@@ -111,7 +111,7 @@ export function computeLiveMetrics(params: {
 
 /**
  * Computes Total Points from:
- * Score = (WPM × 10) + (Errors × 1) + (Accuracy × 2)
+ * Score = (WPM × 10) - (Errors × 1) + (Accuracy × 2)
  */
 export function computeScoreBreakdown(params: {
   netWpm: number;
@@ -133,7 +133,7 @@ export function computeScoreBreakdown(params: {
   const speedPoints = netWpm * 10;
   const errorPoints = errors * 1;
   const accuracyPoints = Math.round(accuracy * 2);
-  const competitionScore = speedPoints + errorPoints + accuracyPoints;
+  const competitionScore = Math.max(0, speedPoints - errorPoints + accuracyPoints);
 
   return {
     speedPoints,

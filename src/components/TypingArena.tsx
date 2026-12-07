@@ -211,11 +211,11 @@ export function TypingArena({
                 Competition Score Formula
               </div>
               <div className="font-mono text-sm sm:text-base font-semibold text-slate-900">
-                Score = (WPM × 10) + (Errors × 1) + (Accuracy × 2)
+                Score = (WPM × 10) − (Errors × 1) + (Accuracy × 2)
               </div>
               <div className="mt-2 text-xs text-slate-500">
-                Net WPM counts 5-character words per minute, Errors counts uncorrected
-                mistakes, and Accuracy is your keystroke precision percentage.
+                Net WPM counts 5-character words per minute, each uncorrected error
+                subtracts 1 point, and Accuracy is your keystroke precision percentage.
               </div>
             </div>
 

@@ -178,8 +178,12 @@ export function ResultsSummary({
                   {result.incorrectChars === 1 ? 'error' : 'errors'} × 1
                 </div>
               </div>
-              <div className="font-mono tabular-nums font-semibold text-slate-900">
-                +{breakdown.errorPoints} pts
+              <div
+                className={`font-mono tabular-nums font-semibold ${
+                  breakdown.errorPoints > 0 ? 'text-red-600' : 'text-slate-900'
+                }`}
+              >
+                {breakdown.errorPoints > 0 ? `-${breakdown.errorPoints}` : '0'} pts
               </div>
             </div>
 
