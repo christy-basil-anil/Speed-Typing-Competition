@@ -152,9 +152,12 @@ export function ResultsSummary({
       {/* Score Breakdown + Pace Chart */}
       <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-slate-200 border-b border-slate-200">
         <div className="lg:col-span-5 p-6 sm:p-8">
-          <div className="flex items-center gap-2 text-sm font-semibold text-slate-900 mb-4">
+          <div className="flex items-center gap-2 text-sm font-semibold text-slate-900 mb-2">
             <Award className="w-4 h-4 text-[#1D4ED8]" aria-hidden="true" />
             <span>Score Breakdown</span>
+          </div>
+          <div className="text-xs font-mono text-slate-500 mb-4">
+            Score = (WPM × 10) − (Errors × 1) + (Accuracy × 2)
           </div>
 
           <div className="space-y-3 text-sm">
