@@ -1,0 +1,8 @@
+{
+  "name": "TypeSprint — 2-Minute Speed Typing Competition",
+  "description": "A precision 2-minute speed typing competition featuring a smooth 60fps countdown timer, live WPM and accuracy tracking, and comprehensive post-round scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
