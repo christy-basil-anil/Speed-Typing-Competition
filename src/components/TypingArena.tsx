@@ -195,8 +195,8 @@ export function TypingArena({
 
       {/* Main Typing Stage */}
       {status === 'READY' ? (
-        <div className="px-6 sm:px-8 py-16 sm:py-20 text-center">
-          <div className="max-w-md mx-auto">
+        <div className="px-6 sm:px-8 py-14 sm:py-16 text-center">
+          <div className="max-w-lg mx-auto">
             <h2 className="font-display text-2xl font-bold text-slate-900 tracking-tight">
               Ready to Begin
             </h2>
@@ -204,6 +204,21 @@ export function TypingArena({
               The competition text is hidden until you begin. Click start to reveal the
               passage and launch your 2-minute countdown timer.
             </p>
+
+            {/* Score Formula Display */}
+            <div className="mt-6 p-4 rounded-lg border border-slate-200 bg-slate-50/70 text-left">
+              <div className="text-xs font-medium text-slate-500 mb-1.5">
+                Competition Score Formula
+              </div>
+              <div className="font-mono text-sm sm:text-base font-semibold text-slate-900">
+                Score = (WPM × 10) + (Errors × 1) + (Accuracy × 2)
+              </div>
+              <div className="mt-2 text-xs text-slate-500">
+                Net WPM counts 5-character words per minute, Errors counts uncorrected
+                mistakes, and Accuracy is your keystroke precision percentage.
+              </div>
+            </div>
+
             <button
               type="button"
               onClick={handleStartClick}
