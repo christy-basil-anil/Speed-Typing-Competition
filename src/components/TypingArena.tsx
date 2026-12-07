@@ -179,16 +179,7 @@ export function TypingArena({
               <span>{soundEnabled ? 'Sound On' : 'Muted'}</span>
             </button>
 
-            {status === 'READY' ? (
-              <button
-                type="button"
-                onClick={handleStartClick}
-                className="inline-flex items-center gap-2 px-5 py-2 min-h-[40px] rounded-lg bg-[#1D4ED8] text-white text-sm font-semibold hover:bg-[#1E40AF] transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
-              >
-                <Play className="w-4 h-4 fill-current" aria-hidden="true" />
-                <span>Start 2-Min Round</span>
-              </button>
-            ) : (
+            {status === 'PLAYING' && (
               <button
                 type="button"
                 onClick={onRestartRound}

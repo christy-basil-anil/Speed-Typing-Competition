@@ -1,7 +1,7 @@
 import { FinishReason, RoundResult, WpmSample } from '../types/typing';
 
 export const ROUND_DURATION_MS = 120_000; // 2 minutes
-export const PASSAGE_ASSET_PATH = '/assets/aistudio/stype_58f8cfac.txt';
+export const PASSAGE_ASSET_PATH = `${import.meta.env.BASE_URL}assets/aistudio/stype_58f8cfac.txt`;
 
 /**
  * Normalizes raw text from the competition .txt file:

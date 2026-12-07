@@ -238,14 +238,6 @@ export default function App() {
     [finishRound, soundEnabled]
   );
 
-  const handleHeaderCta = () => {
-    if (status === 'READY') {
-      handleStartRound();
-    } else {
-      handleRestartRound();
-    }
-  };
-
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F8FA] text-[#0F172A]">
       {/* Clean Top Bar */}
@@ -258,20 +250,9 @@ export default function App() {
             TypeSprint
           </a>
 
-          <div className="shrink-0">
-            <button
-              type="button"
-              onClick={handleHeaderCta}
-              disabled={loadState !== 'ready'}
-              className="px-4 py-2 min-h-[40px] rounded-lg bg-[#1D4ED8] text-white text-xs sm:text-sm font-semibold hover:bg-[#1E40AF] disabled:opacity-50 transition-colors cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
-            >
-              {status === 'READY'
-                ? 'Start Round'
-                : status === 'PLAYING'
-                ? 'Restart Round'
-                : 'New Round'}
-            </button>
-          </div>
+          <span className="text-xs font-medium text-slate-500 whitespace-nowrap shrink-0">
+            2-Minute Speed Challenge
+          </span>
         </div>
       </header>
 
